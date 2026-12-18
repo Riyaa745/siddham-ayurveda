@@ -1,0 +1,65 @@
+.ssa-shop-container { max-width: 1240px; margin-inline: auto; }
+.ssa-shop-page { background: #fffdf9; }
+.ssa-shop-intro { padding: 24px 28px 40px; background: var(--ssa-cream); }
+.ssa-shop-intro .ssa-about-breadcrumb { margin-bottom: 28px; }
+.ssa-shop-intro h1 { font-size: clamp(42px, 5vw, 64px); line-height: 1.04; font-weight: 500; margin: 0 0 18px; }
+.ssa-shop-intro h1 em { color: var(--ssa-brown); font-weight: 500; }
+.ssa-shop-intro > div > p:last-child { color: #66695d; font-size: 14px; margin: 0; }
+.ssa-shop-catalog { padding: 40px 28px 64px; }
+.ssa-shop-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px; margin-bottom: 24px; }
+.ssa-shop-toolbar h2 { font-size: 31px; margin: 0; }
+.ssa-shop-toolbar h2 span { display: block; color: #737567; font-family: var(--ssa-body-font); font-size: 11px; margin-top: 7px; font-weight: 400; }
+.ssa-shop-tools { display: flex; gap: 16px; }
+.ssa-shop-tools label { display: grid; gap: 6px; color: var(--ssa-primary); font-size: 10px; }
+.ssa-shop-tools input, .ssa-shop-tools select { border: 1px solid var(--ssa-border); border-radius: 4px; padding: 10px 12px; background: white; font-size: 12px; color: var(--ssa-text); min-width: 0; }
+.ssa-shop-filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+.ssa-shop-filters[hidden], .ssa-product-card[hidden], .ssa-shop-empty[hidden] { display: none; }
+.ssa-shop-filters button { border: 1px solid var(--ssa-border); border-radius: 24px; padding: 8px 16px; color: var(--ssa-primary); background: white; font-size: 11px; }
+.ssa-shop-filters button[aria-pressed="true"] { background: var(--ssa-primary); color: var(--ssa-cream); border-color: var(--ssa-primary); }
+.ssa-shop-empty { padding: 48px 20px; text-align: center; border: 1px solid var(--ssa-border); color: #66695d; font-size: 14px; }
+.ssa-shop-image-note { margin: 24px 0 0; font-size: 10px; text-align: center; color: #737567; }
+.ssa-drawer-lock { overflow: hidden; }
+.ssa-shopping-drawer { position: fixed; inset: 0 0 0 auto; width: min(460px, 100vw); height: 100%; height: 100dvh; max-width: 100vw; max-height: 100%; margin: 0; padding: 0; border: 0; background: #fffdf9; color: var(--ssa-text); box-shadow: -10px 0 40px #0002; }
+.ssa-shopping-drawer[open] { display: flex; flex-direction: column; }
+.ssa-shopping-drawer::backdrop { background: #10241480; }
+.ssa-drawer-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 25px; border-bottom: 1px solid var(--ssa-border); background: var(--ssa-cream); }
+.ssa-drawer-heading p { margin: 0 0 7px; color: var(--ssa-brown); font-size: 9px; text-transform: uppercase; letter-spacing: 1.3px; }
+.ssa-drawer-heading h2 { font-size: 31px; line-height: 1.1; margin: 0; }
+.ssa-drawer-close { width: 38px; height: 38px; flex-shrink: 0; border: 1px solid var(--ssa-border); border-radius: 50%; background: white; color: var(--ssa-primary); font-size: 27px; }
+.ssa-drawer-body { flex: 1; overflow-y: auto; padding: 0 24px; overscroll-behavior: contain; }
+.ssa-drawer-empty { padding: 70px 16px; text-align: center; }
+.ssa-drawer-empty > i { color: var(--ssa-gold); font-size: 38px; margin-bottom: 24px; }
+.ssa-drawer-empty h3 { font-size: 30px; margin-bottom: 15px; }
+.ssa-drawer-empty p { font-size: 13px; color: #66695d; line-height: 1.8; }
+.ssa-drawer-empty a { display: inline-block; margin-top: 14px; padding-bottom: 6px; color: var(--ssa-primary); border-bottom: 1px solid var(--ssa-gold); font-size: 13px; }
+.ssa-drawer-item { display: flex; gap: 16px; padding: 24px 0; border-bottom: 1px solid var(--ssa-border); }
+.ssa-drawer-item > img { width: 84px; height: 100px; object-fit: cover; border-radius: 5px; background: var(--ssa-cream); }
+.ssa-drawer-item-copy { flex: 1; min-width: 0; }
+.ssa-drawer-item h3 { font-size: 24px; line-height: 1.1; margin: 0 0 7px; }
+.ssa-drawer-item p { color: #737567; font-size: 11px; margin: 0 0 12px; }
+.ssa-drawer-item-controls { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.ssa-drawer-item-controls strong { font-size: 13px; color: var(--ssa-primary); }
+.ssa-drawer-quantity { display: flex; align-items: center; border: 1px solid var(--ssa-border); border-radius: 4px; }
+.ssa-drawer-quantity button { width: 32px; height: 32px; background: var(--ssa-cream); color: var(--ssa-primary); border: 0; font-size: 18px; }
+.ssa-drawer-quantity button:disabled { opacity: .4; }
+.ssa-drawer-quantity span { min-width: 30px; text-align: center; font-size: 12px; }
+.ssa-drawer-remove { border: 0; background: none; color: var(--ssa-brown); padding: 0; font-size: 10px; text-decoration: underline; text-underline-offset: 3px; margin-top: 12px; }
+.ssa-drawer-add { border: 0; border-radius: 3px; background: var(--ssa-primary); color: white; padding: 9px 13px; font-size: 11px; }
+.ssa-drawer-footer { padding: 22px 24px max(22px, env(safe-area-inset-bottom)); background: var(--ssa-cream); border-top: 1px solid var(--ssa-border); }
+.ssa-drawer-footer:empty { display: none; }
+.ssa-drawer-subtotal { display: flex; justify-content: space-between; gap: 16px; color: var(--ssa-primary); font-size: 18px; }
+.ssa-drawer-footer p { font-size: 11px; line-height: 1.7; color: #66695d; margin: 12px 0 18px; }
+.ssa-drawer-continue { display: block; padding: 12px; border-radius: 4px; background: var(--ssa-primary); color: white; text-align: center; font-size: 12px; }
+.ssa-drawer-continue:hover { background: var(--ssa-secondary); color: white; }
+.ssa-drawer-status { margin: 0; padding: 0 24px 12px; font-size: 11px; color: var(--ssa-brown); background: var(--ssa-cream); }
+.ssa-drawer-status:empty { display: none; }
+.ssa-shopping-drawer button:focus-visible, .ssa-shopping-drawer a:focus-visible, .ssa-shop-page input:focus-visible, .ssa-shop-page select:focus-visible, .ssa-shop-page button:focus-visible { outline: 2px solid var(--ssa-gold); outline-offset: 3px; }
+@media (max-width: 767.98px) {
+    .ssa-shop-intro { padding: 18px 20px 30px; }
+    .ssa-shop-catalog { padding: 30px 14px 40px; }
+    .ssa-shop-tools { width: 100%; gap: 12px; }
+    .ssa-shop-tools label { flex: 1; min-width: 0; }
+    .ssa-shop-tools input, .ssa-shop-tools select { width: 100%; font-size: 11px; padding: 10px 8px; }
+    .ssa-drawer-heading { padding: 20px; }
+    .ssa-drawer-body { padding-inline: 18px; }
+}

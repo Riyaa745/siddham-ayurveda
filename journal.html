@@ -39,6 +39,7 @@
 
     <!-- CUSTOM CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/commerce.css">
 
 </head>
 
@@ -112,7 +113,7 @@
 
                             </a>
 
-                            <a href="/wishlist"
+                            <a href="#wishlist" data-shop-panel="wishlist" aria-haspopup="dialog"
                                class="ssa-action-link"
                                aria-label="Wishlist"
                                title="Wishlist">
@@ -121,7 +122,7 @@
 
                             </a>
 
-                            <a href="/cart"
+                            <a href="#cart" data-shop-panel="cart" aria-haspopup="dialog"
                                class="ssa-action-link"
                                aria-label="Shopping Cart"
                                title="Shopping Cart">
@@ -154,7 +155,7 @@
                         </li>
 
                         <li>
-                            <a href="/shop"
+                            <a href="shop.html"
                                class="ssa-nav-link">
                                 Shop All
                             </a>
@@ -381,7 +382,7 @@
 
                         
 
-                        <a href="/cart"
+                        <a href="#cart" data-shop-panel="cart" aria-haspopup="dialog"
                            class="ssa-action-link"
                            aria-label="Shopping Cart">
 
@@ -508,7 +509,7 @@
                     </li>
 
                     <li>
-                        <a href="/shop">
+                        <a href="shop.html">
                             <i class="ssa-sidebar-item-icon fa-solid fa-store" aria-hidden="true"></i><span>Shop All</span>
                             <i class="fa-solid fa-chevron-right"></i>
                         </a>
@@ -677,7 +678,7 @@
                     <h2>Explore</h2>
                     <ul>
                         <li><a href="index.html">Home</a></li>
-                        <li><a href="index.html#products">Our products</a></li>
+                        <li><a href="shop.html">Our products</a></li>
                         <li><a href="index.html#wellness">Wellness concerns</a></li>
                         <li><a href="our-story.html">Our story</a></li>
                         <li><a href="index.html#our-values">Our values</a></li>
@@ -703,8 +704,8 @@
                     <ul>
                         <li><a href="contact-us.html">Contact us <span aria-hidden="true">&#8599;</span></a></li>
                         <li><a href="/account">My account</a></li>
-                        <li><a href="/wishlist">My wishlist</a></li>
-                        <li><a href="/cart">Shopping cart</a></li>
+                        <li><a href="#wishlist" data-shop-panel="wishlist" aria-haspopup="dialog">My wishlist</a></li>
+                        <li><a href="#cart" data-shop-panel="cart" aria-haspopup="dialog">Shopping cart</a></li>
                     </ul>
                     <p class="ssa-footer-care">Your questions matter.<br>Your trust matters more.</p>
                 </nav>
@@ -726,8 +727,9 @@
 
     <!-- CUSTOM JAVASCRIPT -->
     <script src="assets/js/script.js"></script>
+    <script src="assets/js/commerce.js"></script>
 
-<nav class="ssa-mobile-bottom-nav" aria-label="Mobile quick navigation"><a href="index.html" data-mobile-nav="home"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Home</span></a><a href="index.html#products" data-mobile-nav="shop"><i class="fa-solid fa-store" aria-hidden="true"></i><span>Shop</span></a><a href="/wishlist" data-mobile-nav="wishlist"><i class="fa-regular fa-heart" aria-hidden="true"></i><span>Wishlist</span></a><a href="/account" data-mobile-nav="account"><i class="fa-regular fa-user" aria-hidden="true"></i><span>Account</span></a></nav>
+<nav class="ssa-mobile-bottom-nav" aria-label="Mobile quick navigation"><a href="index.html" data-mobile-nav="home"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Home</span></a><a href="shop.html" data-mobile-nav="shop"><i class="fa-solid fa-store" aria-hidden="true"></i><span>Shop</span></a><a href="#wishlist" data-shop-panel="wishlist" aria-haspopup="dialog" data-mobile-nav="wishlist"><i class="fa-regular fa-heart" aria-hidden="true"></i><span>Wishlist</span></a><a href="/account" data-mobile-nav="account"><i class="fa-regular fa-user" aria-hidden="true"></i><span>Account</span></a></nav>
 </body>
 
 </html>
