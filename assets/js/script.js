@@ -415,6 +415,17 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!track) return;
     const previous = document.querySelector(".ssa-category-prev");
     const next = document.querySelector(".ssa-category-next");
+    const mobileGrid = window.matchMedia("(max-width: 767.98px)");
+    const expand = document.querySelector(".ssa-category-expand");
+    track.classList.add("ssa-categories-collapsed");
+    if (expand) {
+        expand.hidden = false;
+        expand.addEventListener("click", function () {
+            const collapsed = track.classList.toggle("ssa-categories-collapsed");
+            expand.setAttribute("aria-expanded", String(!collapsed));
+            expand.textContent = collapsed ? "See all 9 categories \u2192" : "Show fewer categories \u2191";
+        });
+    }
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
     previous.hidden = next.hidden = false;
     function update() {
@@ -431,6 +442,7 @@ document.addEventListener("DOMContentLoaded", function () {
     next.addEventListener("click", function () { move(1); });
     track.addEventListener("scroll", update, { passive: true });
     track.addEventListener("keydown", function (event) {
+        if (mobileGrid.matches) return;
         if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
             event.preventDefault();
             move(event.key === "ArrowLeft" ? -1 : 1);
@@ -441,7 +453,7 @@ document.addEventListener("DOMContentLoaded", function () {
     let autoplay;
     function scheduleCategories() {
         clearInterval(autoplay);
-        if (motion.matches || document.hidden || slider.matches(":hover") || slider.contains(document.activeElement)) return;
+        if (mobileGrid.matches || motion.matches || document.hidden || slider.matches(":hover") || slider.contains(document.activeElement)) return;
         autoplay = setInterval(function () {
             if (track.scrollLeft >= track.scrollWidth - track.clientWidth - 2) {
                 track.scrollTo({ left: 0, behavior: "smooth" });
@@ -457,6 +469,11 @@ document.addEventListener("DOMContentLoaded", function () {
     slider.addEventListener("pointercancel", scheduleCategories);
     document.addEventListener("visibilitychange", scheduleCategories);
     motion.addEventListener("change", scheduleCategories);
+    mobileGrid.addEventListener("change", function () {
+        track.scrollLeft = 0;
+        scheduleCategories();
+        update();
+    });
     scheduleCategories();
     update();
 });
