@@ -1,0 +1,701 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Account | Shree Siddham Ayurveda</title>
+
+    <meta name="description"
+          content="My Account at Shree Siddham Ayurveda.">
+
+    <meta name="theme-color" content="#173D19">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/commerce.css">
+
+    <link rel="stylesheet" href="assets/css/account.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         ANNOUNCEMENT BAR & HEADER START
+    ====================================== -->
+
+
+
+        <!-- ANNOUNCEMENT BAR -->
+        <div class="ssa-announcement-bar">
+            <div class="ssa-announcement-content">
+
+                <i class="fa-solid fa-leaf"></i>
+
+                <p>Rooted in Ayurvedic wisdom &nbsp;&middot;&nbsp; Guided by honesty and care &nbsp;&middot;&nbsp; Discover wellness for every day</p>
+
+                <i class="fa-solid fa-leaf"></i>
+
+            </div>
+        </div>
+
+    <header class="ssa-header" id="ssaHeader">
+        <!-- DESKTOP HEADER -->
+        <div class="ssa-desktop-header">
+
+            <div class="ssa-main-header">
+                <div class="container-fluid">
+                    <div class="ssa-main-header-inner">
+
+                        <!-- LOGO -->
+                        <a href="index.html" class="ssa-logo">
+                            <img src="assets/images/logo-removed.png"
+                                 alt="Shree Siddham Ayurveda">
+                        </a>
+
+                        <!-- SEARCH -->
+                        <div class="ssa-search-wrapper">
+
+                            <form class="ssa-search-form"
+                                  action="/search"
+                                  method="GET"
+                                  role="search">
+
+                                <button type="submit"
+                                        aria-label="Search">
+                                    <i class="fa-solid fa-magnifying-glass"></i>
+                                </button>
+
+                                <input type="search"
+                                       name="q"
+                                       placeholder="Search products..."
+                                       aria-label="Search products"
+                                       required>
+
+                            </form>
+
+                        </div>
+
+                        <!-- HEADER ICONS -->
+                        <div class="ssa-header-actions">
+
+                            <a href="dashboard.html"
+                               class="ssa-action-link"
+                               aria-label="My Account"
+                               title="My Account">
+
+                                <i class="fa-regular fa-user"></i>
+
+                            </a>
+
+                            <a href="#wishlist" data-shop-panel="wishlist" aria-haspopup="dialog"
+                               class="ssa-action-link"
+                               aria-label="Wishlist"
+                               title="Wishlist">
+
+                                <i class="fa-regular fa-heart"></i>
+
+                            </a>
+
+                            <a href="#cart" data-shop-panel="cart" aria-haspopup="dialog"
+                               class="ssa-action-link"
+                               aria-label="Shopping Cart"
+                               title="Shopping Cart">
+
+                                <i class="fa-solid fa-bag-shopping"></i>
+
+                                <span class="ssa-cart-count">0</span>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- DESKTOP NAVIGATION -->
+            <nav class="ssa-navigation"
+                 aria-label="Main navigation">
+
+                <div class="container-fluid">
+
+                    <ul class="ssa-nav-list">
+
+                        <li>
+                            <a href="index.html"
+                               class="ssa-nav-link">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="shop.html"
+                               class="ssa-nav-link">
+                                Shop All
+                            </a>
+                        </li>
+
+                        <!-- WELLNESS MEGA MENU -->
+                        <li class="ssa-mega-parent">
+
+                            <button type="button"
+                                    class="ssa-nav-link"
+                                    id="ssaMegaToggle"
+                                    aria-expanded="false"
+                                    aria-controls="ssaMegaMenu">
+
+                                Wellness Concerns
+
+                                <i class="fa-solid fa-chevron-down"></i>
+
+                            </button>
+
+                            <div class="ssa-mega-menu"
+                                 id="ssaMegaMenu">
+
+                                <h3 class="ssa-mega-heading">
+                                    Shop by Wellness Concern
+                                </h3>
+
+                                <div class="ssa-mega-grid">
+
+                                    <!-- CATEGORY 1 -->
+                                    <a href="/category/digestive-wellness"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-solid fa-leaf"></i>
+                                        </div>
+
+                                        <span>Digestive Wellness</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                    <!-- CATEGORY 2 -->
+                                    <a href="/category/stress-sleep-relaxation"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-regular fa-moon"></i>
+                                        </div>
+
+                                        <span>Stress, Sleep &amp; Relaxation</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                    <!-- CATEGORY 3 -->
+                                    <a href="/category/mens-wellness"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-solid fa-mars"></i>
+                                        </div>
+
+                                        <span>Men's Wellness</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                    <!-- CATEGORY 4 -->
+                                    <a href="/category/womens-wellness"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-solid fa-venus"></i>
+                                        </div>
+
+                                        <span>Women's Wellness</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                    <!-- CATEGORY 5 -->
+                                    <a href="/category/immunity-everyday-wellness"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-solid fa-shield-heart"></i>
+                                        </div>
+
+                                        <span>Immunity &amp; Everyday Wellness</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                    <!-- CATEGORY 6 -->
+                                    <a href="/category/metabolic-weight-wellness"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-solid fa-weight-scale"></i>
+                                        </div>
+
+                                        <span>Metabolic &amp; Weight Wellness</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                    <!-- CATEGORY 7 -->
+                                    <a href="/category/joint-bone-mobility-care"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-solid fa-bone"></i>
+                                        </div>
+
+                                        <span>Joint, Bone &amp; Mobility Care</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                    <!-- CATEGORY 8 -->
+                                    <a href="/category/hair-skin-personal-care"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-solid fa-spa"></i>
+                                        </div>
+
+                                        <span>Hair, Skin &amp; Personal Care</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                    <!-- CATEGORY 9 -->
+                                    <a href="/category/daily-nutrition-healthy-ageing"
+                                       class="ssa-mega-category">
+
+                                        <div class="ssa-category-icon">
+                                            <i class="fa-solid fa-seedling"></i>
+                                        </div>
+
+                                        <span>Daily Nutrition &amp; Healthy Ageing</span>
+
+                                        <i class="fa-solid fa-chevron-right"></i>
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </li>
+
+                        <li>
+                            <a href="our-story.html"
+                               class="ssa-nav-link">
+                                Our Story
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="journal.html"
+                               class="ssa-nav-link">
+                                Journal
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact-us.html"
+                               class="ssa-nav-link">
+                                Contact Us
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+        <!-- =====================================
+             MOBILE HEADER
+        ====================================== -->
+
+        <div class="ssa-mobile-header">
+
+            <div class="container-fluid">
+
+                <div class="ssa-mobile-main">
+
+                    <!-- HAMBURGER -->
+                    <button type="button"
+                            class="ssa-mobile-menu-toggle"
+                            id="ssaMenuOpen"
+                            aria-label="Open menu"
+                            aria-expanded="false"
+                            aria-controls="ssaMobileSidebar">
+
+                        <i class="fa-solid fa-bars"></i>
+
+                    </button>
+
+                    <!-- MOBILE LOGO -->
+                    <a href="index.html"
+                       class="ssa-logo ssa-mobile-logo">
+
+                        <img src="assets/images/logo-removed.png"
+                             alt="Shree Siddham Ayurveda">
+
+                    </a>
+
+                    <!-- MOBILE ICONS -->
+                    <div class="ssa-mobile-actions">
+
+                        
+
+                        <a href="#cart" data-shop-panel="cart" aria-haspopup="dialog"
+                           class="ssa-action-link"
+                           aria-label="Shopping Cart">
+
+                            <i class="fa-solid fa-bag-shopping"></i>
+
+                            <span class="ssa-cart-count">0</span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- MOBILE SEARCH -->
+                <div class="ssa-mobile-search">
+
+                    <form class="ssa-search-form"
+                          action="/search"
+                          method="GET"
+                          role="search">
+
+                        <button type="submit"
+                                aria-label="Search">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                        </button>
+
+                        <input type="search"
+                               name="q"
+                               placeholder="Search wellness products..."
+                               aria-label="Search wellness products"
+                               required>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- =====================================
+         MOBILE SIDEBAR OVERLAY
+    ====================================== -->
+
+    <div class="ssa-menu-overlay"
+         id="ssaMenuOverlay"
+         aria-hidden="true">
+    </div>
+
+    <!-- =====================================
+         MOBILE SIDEBAR
+    ====================================== -->
+
+    <aside class="ssa-mobile-sidebar"
+           id="ssaMobileSidebar"
+           role="dialog"
+           aria-label="Mobile navigation"
+           aria-modal="true"
+           aria-hidden="true"
+           inert>
+
+        <!-- SIDEBAR TOP -->
+        <div class="ssa-sidebar-top">
+
+            <a href="index.html">
+
+                <img src="assets/images/logo-removed.png"
+                     alt="Shree Siddham Ayurveda">
+
+            </a>
+
+            <button type="button"
+                    class="ssa-sidebar-close"
+                    id="ssaMenuClose"
+                    aria-label="Close menu">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <!-- SIDEBAR TABS -->
+        <div class="ssa-sidebar-tabs">
+
+            <button type="button"
+                    class="ssa-sidebar-tab ssa-active"
+                    data-ssa-tab="ssaMenuTab"
+                    aria-pressed="true">
+
+                Menu
+
+            </button>
+
+            <button type="button"
+                    class="ssa-sidebar-tab"
+                    data-ssa-tab="ssaCategoriesTab"
+                    aria-pressed="false">
+
+                Categories
+
+            </button>
+
+        </div>
+
+        <!-- SIDEBAR CONTENT -->
+        <div class="ssa-sidebar-body">
+
+            <!-- MENU TAB -->
+            <div class="ssa-tab-content ssa-active"
+                 id="ssaMenuTab">
+
+                <ul class="ssa-sidebar-list">
+
+                    <li>
+                        <a href="index.html">
+                            <i class="ssa-sidebar-item-icon fa-solid fa-house" aria-hidden="true"></i><span>Home</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="shop.html">
+                            <i class="ssa-sidebar-item-icon fa-solid fa-store" aria-hidden="true"></i><span>Shop All</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <button type="button"
+                                class="ssa-sidebar-category-btn"
+                                id="ssaShowCategories">
+
+                            <i class="ssa-sidebar-item-icon fa-solid fa-seedling" aria-hidden="true"></i><span>Wellness Concerns</span>
+
+                            <i class="fa-solid fa-chevron-right"></i>
+
+                        </button>
+                    </li>
+
+                    <li>
+                        <a href="our-story.html">
+                            <i class="ssa-sidebar-item-icon fa-solid fa-leaf" aria-hidden="true"></i><span>Our Story</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="journal.html">
+                            <i class="ssa-sidebar-item-icon fa-regular fa-newspaper" aria-hidden="true"></i><span>Journal</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact-us.html">
+                            <i class="ssa-sidebar-item-icon fa-regular fa-envelope" aria-hidden="true"></i><span>Contact Us</span>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- CATEGORIES TAB -->
+            <div class="ssa-tab-content"
+                 id="ssaCategoriesTab">
+
+                <ul class="ssa-sidebar-list">
+
+                    <li>
+                        <a href="/category/digestive-wellness"><i class="ssa-sidebar-item-icon fa-solid fa-leaf" aria-hidden="true"></i><span>Digestive Wellness</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/category/stress-sleep-relaxation"><i class="ssa-sidebar-item-icon fa-regular fa-moon" aria-hidden="true"></i><span>Stress, Sleep &amp; Relaxation</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/category/mens-wellness"><i class="ssa-sidebar-item-icon fa-solid fa-mars" aria-hidden="true"></i><span>Men's Wellness</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/category/womens-wellness"><i class="ssa-sidebar-item-icon fa-solid fa-venus" aria-hidden="true"></i><span>Women's Wellness</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/category/immunity-everyday-wellness"><i class="ssa-sidebar-item-icon fa-solid fa-shield-heart" aria-hidden="true"></i><span>Immunity &amp; Everyday Wellness</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/category/metabolic-weight-wellness"><i class="ssa-sidebar-item-icon fa-solid fa-scale-balanced" aria-hidden="true"></i><span>Metabolic &amp; Weight Wellness</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/category/joint-bone-mobility-care"><i class="ssa-sidebar-item-icon fa-solid fa-person-walking" aria-hidden="true"></i><span>Joint, Bone &amp; Mobility Care</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/category/hair-skin-personal-care"><i class="ssa-sidebar-item-icon fa-solid fa-spa" aria-hidden="true"></i><span>Hair, Skin &amp; Personal Care</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/category/daily-nutrition-healthy-ageing"><i class="ssa-sidebar-item-icon fa-solid fa-seedling" aria-hidden="true"></i><span>Daily Nutrition &amp; Healthy Ageing</span><i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- =====================================
+         ANNOUNCEMENT BAR & HEADER END
+    ====================================== -->
+
+
+    <!-- =====================================
+         HOMEPAGE MAIN CONTENT START
+    ====================================== -->
+
+    <main id="main-content" class="ssa-dashboard-page"><section class="ssa-account-signedout" id="ssaAccountSignedOut" aria-labelledby="ssaSignedOutTitle"><i class="fa-regular fa-user" aria-hidden="true"></i><p class="ssa-about-eyebrow">Your account</p><h1 id="ssaSignedOutTitle">Sign in to your space.</h1><p id="ssaSignedOutMessage">Visit your dashboard to manage your details and everyday favourites.</p><div><a class="ssa-account-primary" href="login.html">Sign in &rarr;</a><a class="ssa-account-secondary" href="register.html">Create account</a></div></section><div id="ssaDashboard" hidden><header class="ssa-dashboard-welcome"><div><p class="ssa-about-eyebrow">Your wellness, thoughtfully organised</p><h1>Welcome, <span data-account-name>friend</span>.</h1><p>Your details, favourites and everyday care, in one place.</p></div><a href="shop.html" class="ssa-account-secondary">Continue shopping &rarr;</a></header><p class="ssa-account-preview-note">You are using a design preview. Profile and addresses are stored for this browser session only. Orders, payments and secure authentication are not connected.</p><div class="ssa-dashboard-layout"><aside class="ssa-account-sidebar"><div class="ssa-account-person"><span class="ssa-account-avatar" data-account-initials aria-hidden="true">S</span><div><strong data-account-name>Customer</strong><span data-account-email></span></div></div><nav aria-label="Dashboard sections"><a href="#overview" data-account-tab="overview"><i class="fa-solid fa-house" aria-hidden="true"></i>Overview</a><a href="#orders" data-account-tab="orders"><i class="fa-solid fa-box-open" aria-hidden="true"></i>My orders</a><a href="#wishlist" data-account-tab="wishlist"><i class="fa-regular fa-heart" aria-hidden="true"></i>Wishlist</a><a href="#addresses" data-account-tab="addresses"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Addresses</a><a href="#profile" data-account-tab="profile"><i class="fa-regular fa-user" aria-hidden="true"></i>Account details</a><a href="#payments" data-account-tab="payments"><i class="fa-regular fa-credit-card" aria-hidden="true"></i>Payments</a><a href="#returns" data-account-tab="returns"><i class="fa-solid fa-arrow-rotate-left" aria-hidden="true"></i>Returns & refunds</a><a href="#preferences" data-account-tab="preferences"><i class="fa-regular fa-bell" aria-hidden="true"></i>Preferences</a><a href="#support" data-account-tab="support"><i class="fa-regular fa-circle-question" aria-hidden="true"></i>Help & support</a><button type="button" id="ssaAccountLogout"><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i>Log out</button></nav></aside><div class="ssa-account-panels"><section data-account-panel="overview" aria-labelledby="accountOverviewTitle"><div class="ssa-account-panel-heading"><p class="ssa-about-eyebrow">A little overview</p><h2 id="accountOverviewTitle">Your account at a glance</h2></div><div class="ssa-account-stats"><a href="#orders"><i class="fa-solid fa-box-open" aria-hidden="true"></i><strong>&mdash;</strong><span>Orders &middot; coming soon</span></a><a href="#wishlist"><i class="fa-regular fa-heart" aria-hidden="true"></i><strong id="ssaAccountWishCount">0</strong><span>Saved favourites</span></a><a href="#addresses"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><strong id="ssaAccountAddressCount">0</strong><span>Saved addresses</span></a></div><div class="ssa-account-overview-grid"><div class="ssa-account-box"><h3>Your details</h3><p data-account-name></p><p data-account-email></p><a href="#profile">Edit account details &rarr;</a></div><div class="ssa-account-box"><h3>Your shopping bag</h3><p><span id="ssaAccountCartCount">0</span> items ready to revisit.</p><a href="#cart" data-shop-panel="cart" aria-haspopup="dialog">Open your cart &rarr;</a></div></div><div class="ssa-account-box ssa-account-recent"><h3>Recent orders</h3><p>Order history will appear here when your account is connected to the store.</p><a href="#orders">View order section &rarr;</a></div></section><section data-account-panel="orders" hidden><div class="ssa-account-panel-heading"><h2>My orders</h2><p>Track purchases, delivery updates and order details.</p></div><div class="ssa-account-empty"><i class="fa-solid fa-box-open" aria-hidden="true"></i><h3>Your order history belongs here</h3><p>The order service is not connected yet. No orders have been loaded.</p><a class="ssa-account-secondary" href="shop.html">Explore the shop &rarr;</a></div></section><section data-account-panel="wishlist" hidden><div class="ssa-account-panel-heading"><h2>Your wishlist</h2><p>Good things to come back to, saved in this browser.</p></div><div id="ssaAccountWishlist"></div></section><section data-account-panel="addresses" hidden><div class="ssa-account-panel-heading"><h2>Address book</h2><p>Manage delivery addresses for this account preview.</p></div><div id="ssaAccountAddresses"></div><button class="ssa-account-secondary" type="button" id="ssaAddressNew">+ Add an address</button><form id="ssaAddressForm" class="ssa-address-form" hidden><h3 id="ssaAddressFormTitle">Add address</h3><input type="hidden" id="addressId"><div class="ssa-account-field-grid"><label class="ssa-account-field" for="addressName">Recipient name<input id="addressName" name="addressName" type="text" autocomplete="shipping name" required maxlength="254"></label><label class="ssa-account-field" for="addressPhone">Phone number<input id="addressPhone" name="addressPhone" type="tel" autocomplete="shipping tel" required maxlength="254"></label></div><label class="ssa-account-field" for="addressLine">Address line<input id="addressLine" name="addressLine" type="text" autocomplete="shipping address-line1" required maxlength="254"></label><label class="ssa-account-field" for="addressLine2">Apartment / landmark (optional)<input id="addressLine2" autocomplete="shipping address-line2" maxlength="150"></label><div class="ssa-account-field-grid"><label class="ssa-account-field" for="addressCity">City<input id="addressCity" name="addressCity" type="text" autocomplete="shipping address-level2" required maxlength="254"></label><label class="ssa-account-field" for="addressState">State<input id="addressState" name="addressState" type="text" autocomplete="shipping address-level1" required maxlength="254"></label><label class="ssa-account-field" for="addressPin">PIN code<input id="addressPin" name="addressPin" type="text" autocomplete="shipping postal-code" required maxlength="254"></label><label class="ssa-account-field">Country<input value="India" readonly></label></div><label class="ssa-account-check"><input type="checkbox" id="addressDefault">Set as default delivery address</label><div class="ssa-account-form-actions"><button class="ssa-account-primary" type="submit">Save address</button><button class="ssa-account-secondary" type="button" id="ssaAddressCancel">Cancel</button></div><p class="ssa-account-status" id="ssaAddressStatus" role="status"></p></form></section><section data-account-panel="profile" hidden><div class="ssa-account-panel-heading"><h2>Account details</h2><p>Keep your personal details up to date.</p></div><form id="ssaProfileForm"><div class="ssa-account-field-grid"><label class="ssa-account-field" for="profileName">Full name<input id="profileName" name="profileName" type="text" autocomplete="name" required maxlength="254"></label><label class="ssa-account-field" for="profileEmail">Email address<input id="profileEmail" name="profileEmail" type="email" autocomplete="email" required maxlength="254"></label></div><label class="ssa-account-field">Phone number (optional)<input id="profilePhone" type="tel" autocomplete="tel" maxlength="30"></label><button type="submit" class="ssa-account-primary">Save changes</button><p class="ssa-account-status" id="ssaProfileStatus" role="status"></p></form><div class="ssa-account-box ssa-account-security"><h3>Sign-in &amp; security</h3><p>Changing passwords, verifying email and two-step verification require the authentication service. Passwords are not stored in this preview.</p><a href="forgot-password.html">Password help &rarr;</a></div></section><section data-account-panel="payments" hidden><div class="ssa-account-panel-heading"><h2>Payment methods</h2><p>Manage payment options when secure checkout is available.</p></div><div class="ssa-account-empty"><i class="fa-regular fa-credit-card" aria-hidden="true"></i><h3>Secure checkout is coming</h3><p>No payment details are stored or collected in this preview. Payment methods will be managed through the payment provider.</p><a class="ssa-account-secondary" href="shop.html">Browse products &rarr;</a></div></section><section data-account-panel="returns" hidden><div class="ssa-account-panel-heading"><h2>Returns &amp; refunds</h2><p>Keep track of return requests and refund updates.</p></div><div class="ssa-account-empty"><i class="fa-solid fa-arrow-rotate-left" aria-hidden="true"></i><h3>No return records loaded</h3><p>Return requests require a connected order. For questions, visit our contact page.</p><a class="ssa-account-secondary" href="contact-us.html">Contact support &rarr;</a></div><a class="ssa-account-text-link" href="refund-policy.html">Read the returns policy &rarr;</a></section><section data-account-panel="preferences" hidden><div class="ssa-account-panel-heading"><h2>Your preferences</h2><p>Choose the updates you would like to hear about.</p></div><form id="ssaPreferencesForm"><label class="ssa-account-preference"><span><strong>Wellness journal</strong><small>New articles and thoughtful everyday reads.</small></span><input type="checkbox" id="prefJournal"></label><label class="ssa-account-preference"><span><strong>Collection updates</strong><small>New products and brand announcements.</small></span><input type="checkbox" id="prefProducts"></label><p class="ssa-account-hint">These choices apply to this preview session only and do not subscribe you to email.</p><button class="ssa-account-primary" type="submit">Save preferences</button><p class="ssa-account-status" id="ssaPreferencesStatus" role="status"></p></form></section><section data-account-panel="support" hidden><div class="ssa-account-panel-heading"><h2>Here to help</h2><p>Your questions matter. Your trust matters more.</p></div><div class="ssa-account-support-grid"><a href="contact-us.html"><i class="fa-regular fa-envelope" aria-hidden="true"></i><h3>Talk to us</h3><p>Product questions, order enquiries and feedback.</p></a><a href="shipping-policy.html"><i class="fa-solid fa-truck" aria-hidden="true"></i><h3>Delivery information</h3><p>Find the latest shipping policy.</p></a><a href="refund-policy.html"><i class="fa-solid fa-arrow-rotate-left" aria-hidden="true"></i><h3>Returns &amp; refunds</h3><p>Read our return policy.</p></a><a href="privacy-policy.html"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><h3>Privacy</h3><p>Learn about our privacy policy.</p></a></div></section><p class="ssa-account-status" id="ssaDashboardStatus" role="status"></p></div></div></div></main>
+
+    <!-- =====================================
+         HOMEPAGE MAIN CONTENT END
+    ====================================== -->
+
+
+    <!-- FOOTER START -->
+    <footer class="ssa-footer">
+        <div class="ssa-footer-inner">
+            <div class="ssa-footer-top">
+                <div class="ssa-footer-brand">
+                    <a class="ssa-footer-logo" href="index.html" aria-label="Shree Siddham Ayurveda home"><img src="assets/images/logo-removed.png" alt="Shree Siddham Ayurveda" width="210" height="100" loading="lazy"></a>
+                    <p class="ssa-footer-tagline">Tradition with progress.</p>
+                    <p>Honest Ayurveda, thoughtful care and a commitment to quality. Working towards a healthier India, one home at a time.</p>
+                    <span class="ssa-footer-brand-rule" aria-hidden="true"></span>
+                    <p class="ssa-footer-signoff">Rooted in Ayurveda.<br>Guided by trust.</p>
+                </div>
+                <nav class="ssa-footer-column" aria-label="Footer explore">
+                    <h2>Explore</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Our products</a></li>
+                        <li><a href="index.html#wellness">Wellness concerns</a></li>
+                        <li><a href="our-story.html">Our story</a></li>
+                        <li><a href="index.html#our-values">Our values</a></li>
+                        <li><a href="journal.html">Wellness journal</a></li>
+                    </ul>
+                </nav>
+                <nav class="ssa-footer-column ssa-footer-wellness" aria-label="Footer wellness categories">
+                    <h2>Find your wellness</h2>
+                    <ul>
+                        <li><a href="/category/digestive-wellness">Digestive Wellness</a></li>
+                        <li><a href="/category/stress-sleep-relaxation">Stress, Sleep &amp; Relaxation</a></li>
+                        <li><a href="/category/mens-wellness">Men's Wellness</a></li>
+                        <li><a href="/category/womens-wellness">Women's Wellness</a></li>
+                        <li><a href="/category/immunity-everyday-wellness">Immunity &amp; Everyday Wellness</a></li>
+                        <li><a href="/category/metabolic-weight-wellness">Metabolic &amp; Weight Wellness</a></li>
+                        <li><a href="/category/joint-bone-mobility-care">Joint, Bone &amp; Mobility Care</a></li>
+                        <li><a href="/category/hair-skin-personal-care">Hair, Skin &amp; Personal Care</a></li>
+                        <li><a href="/category/daily-nutrition-healthy-ageing">Daily Nutrition &amp; Healthy Ageing</a></li>
+                    </ul>
+                </nav>
+                <nav class="ssa-footer-column" aria-label="Footer customer care">
+                    <h2>Here to help</h2>
+                    <ul>
+                        <li><a href="contact-us.html">Contact us <span aria-hidden="true">&#8599;</span></a></li>
+                        <li><a href="dashboard.html">My account</a></li>
+                        <li><a href="#wishlist" data-shop-panel="wishlist" aria-haspopup="dialog">My wishlist</a></li>
+                        <li><a href="#cart" data-shop-panel="cart" aria-haspopup="dialog">Shopping cart</a></li>
+                    </ul>
+                    <p class="ssa-footer-care">Your questions matter.<br>Your trust matters more.</p>
+                </nav>
+            </div>
+            <div class="ssa-footer-bottom">
+                <p>&copy; 2026 Shree Siddham Ayurveda. All rights reserved.</p>
+                <p class="ssa-footer-bottom-motto"><i class="fa-solid fa-leaf" aria-hidden="true"></i> Wellness with purpose.</p>
+                <nav class="ssa-footer-legal" aria-label="Legal policies"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><a href="shipping-policy.html">Shipping Policy</a><a href="refund-policy.html">Returns &amp; Refunds</a></nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FOOTER END -->
+    <div class="ssa-whatsapp"><p class="ssa-whatsapp-status" id="ssaWhatsappStatus" role="status" hidden>Our WhatsApp contact will be available soon.</p><button class="ssa-whatsapp-button" type="button" aria-label="Contact us on WhatsApp" aria-describedby="ssaWhatsappStatus"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button></div>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CUSTOM JAVASCRIPT -->
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/commerce.js"></script>
+
+<nav class="ssa-mobile-bottom-nav" aria-label="Mobile quick navigation"><a href="index.html" data-mobile-nav="home"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Home</span></a><a href="shop.html" data-mobile-nav="shop"><i class="fa-solid fa-store" aria-hidden="true"></i><span>Shop</span></a><a href="#wishlist" data-shop-panel="wishlist" aria-haspopup="dialog" data-mobile-nav="wishlist"><i class="fa-regular fa-heart" aria-hidden="true"></i><span>Wishlist</span></a><a href="dashboard.html" data-mobile-nav="account"><i class="fa-regular fa-user" aria-hidden="true"></i><span>Account</span></a></nav>
+    <script src="assets/js/account.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,143 @@
+.ssa-product-image-link { position: absolute; inset: 0; display: block; }
+.ssa-product-info h3 a { color: inherit; }
+.ssa-product-info h3 a:hover { color: var(--ssa-brown); }
+.ssa-pdp { padding: 24px 28px 60px; background: #fffdf9; }
+.ssa-pdp-container { max-width: 1240px; margin-inline: auto; }
+.ssa-pdp .ssa-about-breadcrumb { margin-bottom: 28px; flex-wrap: wrap; }
+.ssa-product-detail-card { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 48px; border: 0; border-radius: 0; background: none; overflow: visible; }
+.ssa-product-detail-card:hover { transform: none; box-shadow: none; }
+.ssa-pdp-main-photo { border: 1px solid var(--ssa-border); border-radius: 10px; overflow: hidden; background: white; }
+.ssa-pdp-main-photo { position: relative; }
+.ssa-pdp-gallery-badges { position: absolute; top: 16px; left: 14px; right: 14px; z-index: 1; display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; pointer-events: none; }
+.ssa-pdp-gallery-badges > span { display: flex; align-items: center; gap: 6px; border-radius: 24px; padding: 7px 11px; background: var(--ssa-primary); color: var(--ssa-cream); font-size: 10px; line-height: 1.4; }
+.ssa-pdp-gallery-badges > span:last-child { background: var(--ssa-cream); color: var(--ssa-brown); border: 1px solid var(--ssa-gold); }
+.ssa-pdp-rating { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: -6px 0 18px; color: #737567; font-size: 11px; }
+.ssa-pdp-rating-stars { color: var(--ssa-gold); font-size: 22px; letter-spacing: 1px; line-height: 1; }
+.ssa-pdp-rating a { color: var(--ssa-primary); border-left: 1px solid var(--ssa-border); padding-left: 10px; text-decoration: underline; text-underline-offset: 3px; }
+#ssaReviewsTitle { scroll-margin-top: 200px; }
+.ssa-pdp-gallery-badges + .ssa-pdp-zoom { padding-top: 56px; }
+.ssa-pdp-zoom { display: block; width: 100%; padding: 24px; border: 0; background: white; color: #737567; }
+.ssa-pdp-zoom > img { display: block; width: 100%; height: 480px; object-fit: contain; }
+.ssa-pdp-zoom > span { display: inline-block; font-size: 10px; margin-top: 12px; }
+.ssa-pdp-thumbnails { display: flex; gap: 12px; margin-top: 14px; }
+.ssa-pdp-thumbnails button { width: 76px; height: 88px; border: 1px solid var(--ssa-border); border-radius: 5px; padding: 5px; background: white; }
+.ssa-pdp-thumbnails button[aria-pressed="true"] { border: 2px solid var(--ssa-gold); }
+.ssa-pdp-thumbnails img { width: 100%; height: 100%; object-fit: contain; }
+.ssa-pdp-gallery-hint { color: #737567; font-size: 10px; margin: 12px 0 0; }
+.ssa-pdp-summary { padding: 10px 0; min-width: 0; }
+.ssa-pdp-summary .ssa-about-eyebrow { font-size: 9px; margin-bottom: 14px; }
+.ssa-pdp-summary h1 { font-size: clamp(38px, 3.8vw, 52px); font-weight: 600; line-height: 1.05; margin: 0 0 22px; }
+.ssa-pdp-description { color: #66695d; font-size: 13px; line-height: 1.85; margin-bottom: 22px; }
+.ssa-pdp-marquee { overflow: hidden; margin-top: 20px; padding: 5px 0; }
+.ssa-pdp-marquee-track { display: flex; width: max-content; animation: ssa-shopping-scroll 28s linear infinite; }
+.ssa-pdp-marquee-group { display: flex; align-items: stretch; gap: 10px; padding-right: 10px; }
+.ssa-pdp-marquee-group a,.ssa-pdp-marquee-group > span { display: inline-flex; align-items: center; gap: 10px; padding: 9px 13px; border: 1px dashed var(--ssa-gold); border-radius: 4px; color: var(--ssa-primary); background: var(--ssa-cream); font-size: 11px; white-space: nowrap; }
+.ssa-pdp-marquee-group i { color: var(--ssa-brown); font-size: 15px; }
+.ssa-pdp-marquee:hover .ssa-pdp-marquee-track,.ssa-pdp-marquee:focus-within .ssa-pdp-marquee-track { animation-play-state: paused; }
+@keyframes ssa-shopping-scroll { to { transform: translateX(-50%); } }
+.ssa-pdp-features { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; padding: 0; margin: 20px 0 24px; list-style: none; }
+.ssa-pdp-features li { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--ssa-primary); line-height: 1.5; }
+.ssa-pdp-features li > span { display: grid; place-items: center; width: 34px; height: 34px; flex-shrink: 0; border-radius: 50%; border: 1px solid var(--ssa-border); background: var(--ssa-cream); color: var(--ssa-brown); font-size: 15px; }
+.ssa-pdp-price-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ssa-pdp-price-row > strong { font-size: 30px; color: var(--ssa-primary); }
+.ssa-pdp-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 22px 0; margin: 18px 0; border-block: 1px solid var(--ssa-border); }
+.ssa-pdp-facts div:last-child { grid-column: 1 / -1; }
+.ssa-pdp-facts dt { color: #737567; font-size: 10px; font-weight: 400; margin-bottom: 5px; }
+.ssa-pdp-facts dd { color: var(--ssa-primary); font-size: 12px; margin: 0; }
+.ssa-pdp-pack-label { color: var(--ssa-primary); font-size: 12px; font-weight: 700; margin: 22px 0 10px; }
+.ssa-pdp-pack-choice { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--ssa-cream); border: 1px solid var(--ssa-gold); border-radius: 5px; color: var(--ssa-primary); }
+.ssa-pdp-pack-choice > i { font-size: 19px; }
+.ssa-pdp-pack-choice > span { flex: 1; font-size: 12px; font-weight: 700; }
+.ssa-pdp-pack-choice small { display: block; margin-top: 4px; color: #737567; font-size: 10px; font-weight: 400; }
+.ssa-pdp-pack-choice strong { font-size: 13px; }
+.ssa-pdp-buy-row { display: flex; align-items: flex-end; gap: 12px; margin-top: 24px; }
+.ssa-pdp-quantity { display: flex; flex-direction: column; gap: 7px; color: var(--ssa-primary); font-size: 10px; }
+.ssa-pdp-quantity > span:last-child { display: flex; border: 1px solid var(--ssa-border); border-radius: 4px; height: 45px; overflow: hidden; }
+.ssa-pdp-quantity button { width: 30px; border: 0; background: var(--ssa-cream); color: var(--ssa-primary); font-size: 18px; }
+.ssa-pdp-quantity input { width: 36px; padding: 4px 0; text-align: center; border: 0; appearance: textfield; font-size: 12px; background: white; color: var(--ssa-primary); }
+.ssa-pdp-quantity input::-webkit-inner-spin-button { appearance: none; }
+.ssa-pdp-buy-row .ssa-product-add { height: 45px; flex: 1; margin: 0; }
+.ssa-pdp-buy-row .ssa-product-wish { position: static; width: 45px; height: 45px; border-radius: 5px; flex-shrink: 0; }
+.ssa-pdp-service-links { display: flex; flex-direction: column; gap: 12px; margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--ssa-border); }
+.ssa-pdp-service-links a { display: flex; align-items: center; gap: 12px; color: #66695d; font-size: 11px; }
+.ssa-pdp-service-links i { color: var(--ssa-brown); width: 18px; text-align: center; }
+.ssa-pdp-information { display: grid; grid-template-columns: .65fr 1.35fr; gap: 50px; margin-top: 60px; padding: 36px; border: 1px solid var(--ssa-border); border-radius: 8px; background: var(--ssa-cream); }
+.ssa-pdp-information h2 { font-size: 44px; line-height: 1.05; }
+.ssa-pdp-information h2 em { color: var(--ssa-brown); }
+.ssa-pdp-information-intro > p:last-child { color: #737567; font-size: 12px; margin-top: 18px; }
+.ssa-pdp details { border-bottom: 1px solid var(--ssa-border); padding: 18px 0; }
+.ssa-pdp summary { cursor: pointer; color: var(--ssa-primary); font-size: 13px; font-weight: 700; }
+.ssa-pdp details p { color: #66695d; font-size: 12px; line-height: 1.9; margin: 16px 0 0; }
+.ssa-pdp details a { display: inline-block; color: var(--ssa-brown); font-size: 11px; margin-top: 12px; }
+.ssa-pdp-faq { max-width: 850px; margin: 56px auto; }
+.ssa-pdp-faq h2 { text-align: center; font-size: 36px; margin-bottom: 20px; }
+.ssa-pdp-faq { max-width: none; margin-block: 56px; }
+.ssa-pdp-faq > .ssa-about-eyebrow { text-align: center; margin-bottom: 12px; }
+.ssa-pdp-faq > h2 { margin-bottom: 28px; }
+.ssa-pdp-faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+.ssa-pdp-faq-grid details { border: 1px solid var(--ssa-border); border-radius: 8px; padding: 0; background: var(--ssa-cream); overflow: hidden; }
+.ssa-pdp-faq-grid summary { display: flex; align-items: center; gap: 12px; padding: 22px 20px; list-style: none; min-height: 88px; }
+.ssa-pdp-faq-grid summary::-webkit-details-marker { display: none; }
+.ssa-pdp-faq-grid summary > i { font-size: 22px; color: var(--ssa-brown); flex-shrink: 0; }
+.ssa-pdp-faq-grid summary > span { flex: 1; line-height: 1.6; }
+.ssa-pdp-faq-grid summary::after { content: "+"; color: var(--ssa-brown); font-size: 23px; font-weight: 400; }
+.ssa-pdp-faq-grid details[open] summary::after { content: "−"; }
+.ssa-pdp-faq-grid details[open] { border-color: var(--ssa-gold); }
+.ssa-pdp-faq-grid details > div { padding: 0 20px 22px 54px; }
+.ssa-pdp-faq-grid details p { margin: 0; }
+.ssa-pdp-reviews { padding: 42px 32px; margin-top: 48px; border-radius: 10px; background: var(--ssa-cream); border: 1px solid var(--ssa-border); }
+.ssa-pdp-reviews-heading { text-align: center; }
+.ssa-pdp-reviews-heading .ssa-about-eyebrow { margin-bottom: 12px; }
+.ssa-pdp-reviews h2 { font-size: 38px; margin-bottom: 16px; }
+.ssa-pdp-reviews-heading > p:last-child { font-size: 12px; color: #737567; line-height: 1.8; }
+.ssa-pdp-review-empty { display: flex; align-items: center; gap: 22px; padding: 24px; margin-top: 28px; border: 1px solid var(--ssa-border); border-radius: 7px; background: white; }
+.ssa-pdp-review-empty > span { display: grid; place-items: center; width: 58px; height: 58px; border: 1px solid var(--ssa-gold); border-radius: 50%; flex-shrink: 0; font-size: 25px; color: var(--ssa-brown); }
+.ssa-pdp-review-empty > div { flex: 1; }
+.ssa-pdp-review-empty h3 { font-size: 27px; margin-bottom: 9px; }
+.ssa-pdp-review-empty p { font-size: 12px; color: #737567; margin: 0; }
+.ssa-pdp-review-empty > a { font-size: 12px; color: var(--ssa-primary); border-bottom: 1px solid var(--ssa-gold); padding-block: 8px; }
+@media(prefers-reduced-motion:reduce) {
+ .ssa-pdp-marquee-track { animation: none; }
+ .ssa-pdp-marquee { overflow-x: auto; }
+ .ssa-pdp-marquee-group[aria-hidden="true"] { display: none; }
+}
+.ssa-pdp-section-heading { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 18px; margin-bottom: 24px; }
+.ssa-pdp-section-heading h2 { font-size: 36px; margin: 0; }
+.ssa-pdp-section-heading .ssa-about-eyebrow { margin-bottom: 10px; }
+.ssa-pdp-section-heading > a { color: var(--ssa-primary); border-bottom: 1px solid var(--ssa-gold); font-size: 12px; padding-bottom: 5px; }
+.ssa-pdp-section-heading > span { color: #737567; font-size: 11px; }
+.ssa-pdp-related .ssa-products-grid,.ssa-pdp-recent .ssa-products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ssa-pdp-recent { margin-top: 48px; }
+.ssa-pdp-recent[hidden] { display: none; }
+.ssa-pdp-image-dialog { width: min(850px, 95vw); max-height: 90dvh; border: 0; padding: 38px 18px 18px; border-radius: 8px; background: white; }
+.ssa-pdp-image-dialog::backdrop { background: #10241499; }
+.ssa-pdp-image-dialog > button { position: absolute; top: 5px; right: 10px; background: white; border: 0; color: var(--ssa-primary); font-size: 28px; }
+.ssa-pdp-image-dialog img { display: block; width: 100%; height: 75dvh; object-fit: contain; }
+.ssa-pdp a:focus-visible,.ssa-pdp button:focus-visible,.ssa-pdp summary:focus-visible,.ssa-pdp input:focus-visible { outline: 2px solid var(--ssa-gold); outline-offset: 3px; }
+@media(max-width:991.98px) {
+ .ssa-product-detail-card { gap: 28px; }
+ .ssa-pdp-zoom > img { height: 380px; }
+}
+@media(max-width:767.98px) {
+ .ssa-pdp { padding: 20px 16px 40px; }
+ .ssa-product-detail-card { grid-template-columns: 1fr; gap: 26px; }
+ .ssa-pdp-zoom { padding: 18px; }
+ .ssa-pdp-zoom > img { height: 360px; }
+ .ssa-pdp-summary h1 { font-size: 40px; }
+ .ssa-pdp-information { grid-template-columns: 1fr; gap: 16px; padding: 26px 20px; margin-top: 36px; }
+ .ssa-pdp-information h2 { font-size: 36px; }
+ .ssa-pdp-information h2 br { display: none; }
+ .ssa-pdp-faq { margin: 36px auto; }
+ .ssa-pdp-faq h2,.ssa-pdp-section-heading h2 { font-size: 30px; }
+ .ssa-pdp-faq-grid { grid-template-columns: 1fr; gap: 12px; }
+ .ssa-pdp-faq-grid summary { min-height: 76px; padding: 18px 16px; font-size: 12px; }
+ .ssa-pdp-faq-grid details > div { padding-left: 50px; padding-right: 16px; }
+ .ssa-pdp-reviews { padding: 30px 18px; margin-top: 34px; }
+ .ssa-pdp-reviews h2 { font-size: 31px; }
+ .ssa-pdp-review-empty { flex-direction: column; align-items: flex-start; padding: 22px; gap: 16px; }
+ .ssa-pdp-features { gap: 12px; }
+ .ssa-pdp-features li { font-size: 11px; gap: 8px; }
+ .ssa-pdp-gallery-badges > span { font-size: 9px; padding: 6px 9px; }
+ .ssa-pdp-related .ssa-products-grid,.ssa-pdp-recent .ssa-products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .ssa-pdp-buy-row { gap: 8px; }
+}

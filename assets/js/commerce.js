@@ -1,9 +1,9 @@
 document.addEventListener('DOMContentLoaded', function () {
     const catalog = [
-        { id: 'ayushakti-capsule', name: 'Ayushakti Capsule', price: 2845, size: '60 capsules', format: 'capsules', photo: 8329290 },
-        { id: 'ayushakti-powder', name: 'Ayushakti Powder', price: 2245, size: '100 g', format: 'powder', photo: 8329296 },
-        { id: 'ayushakti-juice', name: 'Ayushakti Juice', price: 7845, size: '450 ml', format: 'juice', photo: 6932889 },
-        { id: 'ayupulse-wrs', name: 'Ayupulse WRS', price: 1490, size: '200 g', format: 'wrs', photo: 7596889 }
+        { id: 'ayushakti-capsule', name: 'Ayushakti Capsule', price: 2845, size: '60 capsules', format: 'capsules', photo: 'assets/images/products/ayusahkti-capsule.png' },
+        { id: 'ayushakti-powder', name: 'Ayushakti Powder', price: 2245, size: '100 g', format: 'powder', photo: 'assets/images/products/ayusakti-powder1.png' },
+        { id: 'ayushakti-juice', name: 'Ayushakti Juice', price: 7845, size: '450 ml', format: 'juice', photo: 'assets/images/products/ayusakkti-juice1.png' },
+        { id: 'ayupulse-wrs', name: 'Ayupulse WRS', price: 1490, size: '200 g', format: 'wrs', photo: 'assets/images/products/ayusakti-wrs1.png' }
     ];
     const find = id => catalog.find(product => product.id === id);
     const money = value => new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 }).format(value);
@@ -28,6 +28,7 @@ document.addEventListener('DOMContentLoaded', function () {
             localStorage.setItem('ssa-wishlist', JSON.stringify(wishlist));
             persisted = true;
         } catch { persisted = false; }
+        window.dispatchEvent(new Event('ssa:commerce-change'));
     }
     let status = document.getElementById('ssaShopStatus');
     if (!status) {
@@ -48,7 +49,7 @@ document.addEventListener('DOMContentLoaded', function () {
         status.textContent = text;
         drawerStatus.textContent = text;
     }
-    function image(product) { return 'https://images.pexels.com/photos/' + product.photo + '/pexels-photo-' + product.photo + '.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=240'; }
+    function image(product) { return product.photo; }
     function renderDrawer() {
         dialog.querySelector('h2').textContent = mode === 'cart' ? 'Your shopping cart' : 'Your wishlist';
         const items = mode === 'cart' ? cart : wishlist.map(id => ({ id }));
@@ -61,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const controls = mode === 'cart'
                 ? '<div class="ssa-drawer-quantity" aria-label="Quantity for ' + p.name + '"><button type="button" data-action="decrease" aria-label="Decrease ' + p.name + ' quantity" ' + (item.quantity === 1 ? 'disabled' : '') + '>&minus;</button><span>' + item.quantity + '</span><button type="button" data-action="increase" aria-label="Increase ' + p.name + ' quantity" ' + (item.quantity === 99 ? 'disabled' : '') + '>+</button></div><strong>' + money(p.price * item.quantity) + '</strong>'
                 : '<button type="button" class="ssa-drawer-add" data-action="add">Add to cart +</button>';
-            return '<article class="ssa-drawer-item" data-item="' + p.id + '"><img src="' + image(p) + '" alt="Illustrative herbal lifestyle photo" width="84" height="100"><div class="ssa-drawer-item-copy"><h3>' + p.name + '</h3><p>' + p.size + ' &middot; ' + money(p.price) + '</p><div class="ssa-drawer-item-controls">' + controls + '</div><button type="button" class="ssa-drawer-remove" data-action="remove" aria-label="Remove ' + p.name + '">Remove</button></div></article>';
+            return '<article class="ssa-drawer-item" data-item="' + p.id + '"><img src="' + image(p) + '" alt="' + p.name + ' product packaging" width="84" height="100"><div class="ssa-drawer-item-copy"><h3>' + p.name + '</h3><p>' + p.size + ' &middot; ' + money(p.price) + '</p><div class="ssa-drawer-item-controls">' + controls + '</div><button type="button" class="ssa-drawer-remove" data-action="remove" aria-label="Remove ' + p.name + '">Remove</button></div></article>';
         }).join('');
         footer.innerHTML = mode === 'cart'
             ? '<div class="ssa-drawer-subtotal"><span>Subtotal</span><strong>' + money(cart.reduce((sum, item) => sum + find(item.id).price * item.quantity, 0)) + '</strong></div><p>Checkout and delivery options are not available yet. Your cart is saved in this browser.</p><a href="shop.html" class="ssa-drawer-continue">Continue shopping &rarr;</a>'
@@ -81,11 +82,14 @@ document.addEventListener('DOMContentLoaded', function () {
         });
         if (dialog.open) renderDrawer();
     }
-    function add(id) {
+    function add(id, quantity = 1) {
+        quantity = Math.max(1, Math.min(99, Math.floor(Number(quantity) || 1)));
         const item = cart.find(item => item.id === id);
         if (item && item.quantity >= 99) { announce('Maximum quantity is 99 per product.'); return; }
-        if (item) item.quantity++; else cart.push({ id, quantity: 1 });
-        save(); render(); announce(find(id).name + ' added to cart.');
+        if ((item?.quantity || 0) + quantity > 99) { announce('Maximum quantity is 99 per product. Choose a smaller quantity.'); return false; }
+        if (item) item.quantity += quantity; else cart.push({ id, quantity });
+        save(); render(); announce(quantity + ' × ' + find(id).name + ' added to cart.');
+        return true;
     }
     function openPanel(type, trigger) {
         mode = type; opener = trigger; drawerStatus.textContent = '';
@@ -102,7 +106,10 @@ document.addEventListener('DOMContentLoaded', function () {
         const card = event.target.closest('.ssa-product-card');
         if (!card || !find(card.dataset.productId)) return;
         const id = card.dataset.productId;
-        if (event.target.closest('.ssa-product-add')) { add(id); openPanel('cart', event.target.closest('button')); }
+        if (event.target.closest('.ssa-product-add')) {
+            const quantity = card.querySelector('#ssaPdpQuantity')?.value || 1;
+            if (add(id, quantity)) openPanel('cart', event.target.closest('button'));
+        }
         if (event.target.closest('.ssa-product-wish')) {
             wishlist = wishlist.includes(id) ? wishlist.filter(value => value !== id) : [...wishlist, id];
             save(); render(); announce(find(id).name + (wishlist.includes(id) ? ' saved to wishlist.' : ' removed from wishlist.'));
