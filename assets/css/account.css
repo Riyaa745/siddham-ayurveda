@@ -1,20 +1,20 @@
-.ssa-auth-page,.ssa-dashboard-page,.ssa-recovery-page { background:#fffdf9; padding:48px 28px 64px; }
+.ssa-auth-page,.ssa-dashboard-page,.ssa-recovery-page { background:#fbf8f1; padding:48px 28px 64px; }
 .ssa-auth-layout { display:grid; grid-template-columns:1fr 1fr; max-width:1100px; margin:auto; border:1px solid var(--ssa-border); border-radius:12px; overflow:hidden; }
 .ssa-auth-story { background:var(--ssa-cream); padding:38px; }
 .ssa-auth-story h1 { font-size:46px; line-height:1.05; margin:0 0 20px; }
 .ssa-auth-story em { color:var(--ssa-brown); font-weight:500; }
-.ssa-auth-story > p:not(.ssa-about-eyebrow) { color:#66695d; font-size:13px; line-height:1.8; }
+.ssa-auth-story > p:not(.ssa-about-eyebrow) { color:#655d48; font-size:13px; line-height:1.8; }
 .ssa-auth-story img { width:100%; height:245px; object-fit:cover; border-radius:60px 5px 5px 5px; margin-top:16px; }
 .ssa-auth-story .ssa-auth-story-note { color:var(--ssa-brown); font-family:var(--ssa-heading-font); font-size:24px; margin:18px 0 0; }
 .ssa-auth-card { padding:38px; background:white; }
 .ssa-auth-tabs { display:flex; gap:28px; border-bottom:1px solid var(--ssa-border); margin-bottom:30px; }
-.ssa-auth-tabs a { color:#737567; font-size:12px; padding-bottom:12px; }
+.ssa-auth-tabs a { color:#6f644c; font-size:12px; padding-bottom:12px; }
 .ssa-auth-tabs a[aria-current] { border-bottom:2px solid var(--ssa-primary); color:var(--ssa-primary); font-weight:700; }
 .ssa-auth-card h2 { font-size:36px; line-height:1.05; margin:0 0 14px; }
-.ssa-auth-subtitle,.ssa-auth-card > p,.ssa-auth-switch { color:#66695d; font-size:12px; line-height:1.8; }
-.ssa-account-preview-note { padding:12px 16px; border-left:2px solid var(--ssa-gold); background:var(--ssa-cream); font-size:11px!important; line-height:1.8; color:#66695d; }
+.ssa-auth-subtitle,.ssa-auth-card > p,.ssa-auth-switch { color:#655d48; font-size:12px; line-height:1.8; }
+.ssa-account-preview-note { padding:12px 16px; border-left:2px solid var(--ssa-gold); background:var(--ssa-cream); font-size:11px!important; line-height:1.8; color:#655d48; }
 .ssa-account-field { display:flex; flex-direction:column; gap:7px; color:var(--ssa-primary); font-size:11px; font-weight:700; margin-bottom:18px; min-width:0; }
-.ssa-account-field input { width:100%; border:1px solid var(--ssa-border); border-radius:4px; background:#fdfbf7; padding:12px; font-size:13px; font-weight:400; color:var(--ssa-text); }
+.ssa-account-field input { width:100%; border:1px solid var(--ssa-border); border-radius:4px; background:#fbf8f1; padding:12px; font-size:13px; font-weight:400; color:var(--ssa-text); }
 .ssa-account-field-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 .ssa-password-field { position:relative; }
 .ssa-password-field input { padding-right:60px; }
@@ -27,10 +27,10 @@
 .ssa-auth-card form > .ssa-account-primary { width:100%; margin-top:16px; }
 .ssa-account-text-link,.ssa-auth-switch a { color:var(--ssa-brown); font-size:11px; text-decoration:underline; text-underline-offset:3px; }
 .ssa-auth-switch { margin:24px 0 0; text-align:center; }
-.ssa-account-check { display:flex; align-items:flex-start; gap:10px; font-size:11px; line-height:1.8; color:#66695d; margin-bottom:16px; }
+.ssa-account-check { display:flex; align-items:flex-start; gap:10px; font-size:11px; line-height:1.8; color:#655d48; margin-bottom:16px; }
 .ssa-account-check input { margin-top:4px; accent-color:var(--ssa-primary); }
 .ssa-account-check a { color:var(--ssa-brown); }
-.ssa-account-hint { color:#737567; font-size:11px; line-height:1.8; }
+.ssa-account-hint { color:#6f644c; font-size:11px; line-height:1.8; }
 .ssa-account-status { color:var(--ssa-brown); font-size:12px; line-height:1.8; margin:16px 0 0; }
 .ssa-account-status:empty { display:none; }
 .ssa-recovery-page > section { max-width:520px; margin:auto; border:1px solid var(--ssa-border); border-radius:10px; }
@@ -40,19 +40,19 @@
 .ssa-account-signedout { text-align:center; padding:48px 20px; }
 .ssa-account-signedout > i { font-size:38px; color:var(--ssa-gold); margin-bottom:22px; }
 .ssa-account-signedout h1 { font-size:44px; }
-.ssa-account-signedout > p:not(.ssa-about-eyebrow) { font-size:13px; color:#66695d; }
+.ssa-account-signedout > p:not(.ssa-about-eyebrow) { font-size:13px; color:#655d48; }
 .ssa-account-signedout > div { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:26px; }
 .ssa-dashboard-welcome { display:flex; align-items:center; justify-content:space-between; gap:24px; margin-bottom:24px; }
 .ssa-dashboard-welcome h1 { font-size:42px; margin:0 0 12px; }
 .ssa-dashboard-welcome .ssa-about-eyebrow { margin-bottom:10px; }
-.ssa-dashboard-welcome p:last-child { font-size:13px; color:#66695d; margin-bottom:0; }
+.ssa-dashboard-welcome p:last-child { font-size:13px; color:#655d48; margin-bottom:0; }
 .ssa-dashboard-layout { display:grid; grid-template-columns:250px minmax(0,1fr); gap:28px; margin-top:28px; align-items:start; }
 .ssa-account-sidebar { border:1px solid var(--ssa-border); border-radius:8px; background:var(--ssa-cream); overflow:hidden; }
 .ssa-account-person { display:flex; align-items:center; gap:12px; padding:20px 16px; border-bottom:1px solid var(--ssa-border); }
-.ssa-account-avatar { display:grid; place-items:center; width:40px; height:40px; flex-shrink:0; border-radius:50%; background:var(--ssa-primary); color:#e1bc74; font-size:15px; }
+.ssa-account-avatar { display:grid; place-items:center; width:40px; height:40px; flex-shrink:0; border-radius:50%; background:var(--ssa-primary); color:#d9b754; font-size:15px; }
 .ssa-account-person > div { min-width:0; }
 .ssa-account-person strong { display:block; color:var(--ssa-primary); font-size:12px; overflow-wrap:anywhere; }
-.ssa-account-person div > span { display:block; font-size:10px; color:#737567; overflow-wrap:anywhere; margin-top:4px; }
+.ssa-account-person div > span { display:block; font-size:10px; color:#6f644c; overflow-wrap:anywhere; margin-top:4px; }
 .ssa-account-sidebar nav { padding:10px; }
 .ssa-account-sidebar nav a,.ssa-account-sidebar nav button { display:flex; align-items:center; gap:12px; padding:12px; width:100%; border:0; background:none; color:var(--ssa-primary); font-size:12px; border-radius:4px; text-align:left; }
 .ssa-account-sidebar nav i { width:18px; text-align:center; }
@@ -62,7 +62,7 @@
 .ssa-account-panel-heading { margin-bottom:26px; }
 .ssa-account-panel-heading h2 { font-size:34px; margin:0 0 10px; }
 .ssa-account-panel-heading .ssa-about-eyebrow { margin-bottom:10px; }
-.ssa-account-panel-heading p:not(.ssa-about-eyebrow) { color:#737567; font-size:12px; line-height:1.8; }
+.ssa-account-panel-heading p:not(.ssa-about-eyebrow) { color:#6f644c; font-size:12px; line-height:1.8; }
 .ssa-account-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-bottom:22px; }
 .ssa-account-stats a { display:flex; align-items:flex-start; flex-direction:column; border:1px solid var(--ssa-border); border-radius:6px; background:var(--ssa-cream); padding:20px; color:var(--ssa-primary); }
 .ssa-account-stats i { color:var(--ssa-gold); font-size:20px; }
@@ -71,13 +71,13 @@
 .ssa-account-overview-grid,.ssa-account-support-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
 .ssa-account-box,.ssa-account-address,.ssa-account-support-grid > a { padding:22px; border:1px solid var(--ssa-border); border-radius:6px; }
 .ssa-account-box h3,.ssa-account-address h3,.ssa-account-support-grid h3 { font-size:25px; margin:0 0 12px; }
-.ssa-account-box p,.ssa-account-address p,.ssa-account-support-grid p { color:#737567; font-size:12px; line-height:1.8; margin-bottom:8px; overflow-wrap:anywhere; }
+.ssa-account-box p,.ssa-account-address p,.ssa-account-support-grid p { color:#6f644c; font-size:12px; line-height:1.8; margin-bottom:8px; overflow-wrap:anywhere; }
 .ssa-account-box a { display:inline-block; color:var(--ssa-brown); font-size:11px; margin-top:12px; }
 .ssa-account-recent,.ssa-account-security { margin-top:20px; }
 .ssa-account-empty { text-align:center; padding:40px 20px; }
 .ssa-account-empty > i { font-size:36px; color:var(--ssa-gold); margin-bottom:24px; }
 .ssa-account-empty h3 { font-size:30px; }
-.ssa-account-empty p { font-size:13px; color:#737567; line-height:1.8; max-width:440px; margin:16px auto 24px; }
+.ssa-account-empty p { font-size:13px; color:#6f644c; line-height:1.8; max-width:440px; margin:16px auto 24px; }
 .ssa-account-address { margin-bottom:18px; }
 .ssa-account-address-badge { display:inline-block; padding:4px 8px; font-size:10px; background:var(--ssa-cream); color:var(--ssa-brown); margin-bottom:12px; }
 .ssa-account-form-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
@@ -88,7 +88,7 @@
 .ssa-account-wish-row p { color:var(--ssa-brown); font-size:13px; margin:0; }
 .ssa-account-preference { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:20px 0; border-bottom:1px solid var(--ssa-border); }
 .ssa-account-preference strong { display:block; color:var(--ssa-primary); font-size:13px; }
-.ssa-account-preference small { display:block; color:#737567; font-size:11px; margin-top:7px; }
+.ssa-account-preference small { display:block; color:#6f644c; font-size:11px; margin-top:7px; }
 .ssa-account-preference input { width:18px; height:18px; accent-color:var(--ssa-primary); }
 .ssa-account-support-grid > a { color:var(--ssa-primary); }
 .ssa-account-support-grid i { color:var(--ssa-gold); font-size:22px; margin-bottom:18px; }
